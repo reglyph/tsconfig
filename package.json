@@ -1,0 +1,16 @@
+{
+  "name": "@reglyph/tsconfig",
+  "version": "1.0.0",
+  "description": "Yet another TypeScript config for Reglyph projects",
+  "scripts": {
+    "prepare": "husky install"
+  },
+  "keywords": ["ts", "typescript", "conig"],
+  "license": "MIT",
+  "files": ["tsconfig.json"],
+  "devDependencies": {
+    "@commitlint/cli": "^20.2.0",
+    "@commitlint/config-conventional": "^20.2.0",
+    "husky": "^9.1.7"
+  }
+}
